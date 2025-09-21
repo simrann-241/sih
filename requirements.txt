@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+pandas
+xarray
+netCDF4
+plotly
+pyarrow
+requests
